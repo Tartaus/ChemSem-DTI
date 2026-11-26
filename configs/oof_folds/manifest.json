@@ -1,0 +1,442 @@
+{
+  "bindingdb_cluster_seed0": {
+    "dataset": "bindingdb/cluster",
+    "seed": 0,
+    "file": "bindingdb_cluster_seed0.npz",
+    "sha256": "b85a6f46e258698ea9225b85d3ab0f4eff1e609e69df8898aeae33daac3e3231",
+    "selected_fold_seed": 2229,
+    "search_seed": 2209,
+    "seed_trials": 32,
+    "count": 15853,
+    "train_pair_order_sha256": "89c5a9ea6bf7f39a046643afceb60bcdcee6809c1b41dc78fee4ddefbc6396b2",
+    "fold_counts": [
+      5057,
+      4734,
+      6062
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "278d05a1eabbe43b850688774c00c53fd9062acfd270fba91e0487d6c43c55b7",
+      "22bfaef6376f6a31b1db434b0dd3154c94c2675ded5af5c28742537dc1e243a8",
+      "44ed689468b35e055271d6221ea603bc16e56d0a1505618324534a201c6fcd2f"
+    ]
+  },
+  "bindingdb_cluster_seed1": {
+    "dataset": "bindingdb/cluster",
+    "seed": 1,
+    "file": "bindingdb_cluster_seed1.npz",
+    "sha256": "4974517a4b6ed31a63967e366fd64f7da8fc5dce2f9f319763fd3bac3f15e09b",
+    "selected_fold_seed": 2325,
+    "search_seed": 2309,
+    "seed_trials": 32,
+    "count": 15853,
+    "train_pair_order_sha256": "89c5a9ea6bf7f39a046643afceb60bcdcee6809c1b41dc78fee4ddefbc6396b2",
+    "fold_counts": [
+      5261,
+      5538,
+      5054
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "238ce922001c5c15a8cca1eb9d0808d3f85da832020f80bb6b5e9075d68c52e2",
+      "1ec67a7780117e4d220c8a07ffe274294e1c56a8260d800534a2a9ecc54da235",
+      "272a328dc53738916b5d579deaea0522fa9e13a6b61d13c28df973ab46c29eea"
+    ]
+  },
+  "bindingdb_cluster_seed2": {
+    "dataset": "bindingdb/cluster",
+    "seed": 2,
+    "file": "bindingdb_cluster_seed2.npz",
+    "sha256": "39d2fd4c49495891dd1fad480d9df62aefede004acbe008cf5c79af52962c026",
+    "selected_fold_seed": 2424,
+    "search_seed": 2409,
+    "seed_trials": 32,
+    "count": 15853,
+    "train_pair_order_sha256": "89c5a9ea6bf7f39a046643afceb60bcdcee6809c1b41dc78fee4ddefbc6396b2",
+    "fold_counts": [
+      6045,
+      3897,
+      5911
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "04789ef3a1904125c1b25ae3a7fc9b886bb39b2a1c194ed31783d0db91d7e7c2",
+      "d050fd6eb53e668c161c5ac9af734111ee9417230cd2527675a96b522ba68e18",
+      "88f0711ff5c1dabd03ab1c9f1d1cb754d99b027c69087ddbc69d4cf3f69f1d6b"
+    ]
+  },
+  "bindingdb_cluster_seed3": {
+    "dataset": "bindingdb/cluster",
+    "seed": 3,
+    "file": "bindingdb_cluster_seed3.npz",
+    "sha256": "8f24a0a793e47269a6c8903841c01fca70dc58820df5bc7a48736efee8728a63",
+    "selected_fold_seed": 2531,
+    "search_seed": 2509,
+    "seed_trials": 32,
+    "count": 15853,
+    "train_pair_order_sha256": "89c5a9ea6bf7f39a046643afceb60bcdcee6809c1b41dc78fee4ddefbc6396b2",
+    "fold_counts": [
+      4769,
+      4429,
+      6655
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "9728cbf9acb8736695312f1f16dbe740a85ff8d81f56ec9a25d497b7d00429da",
+      "7ba285a3a3f7ec28f3fffd2e5d0dcd4983c4c35f1f3125fdd2302f7c69481883",
+      "4e207ab94d3083de985b89917fa4bb07eb95b9bbb541ab79eed9579206eaf948"
+    ]
+  },
+  "bindingdb_cluster_seed4": {
+    "dataset": "bindingdb/cluster",
+    "seed": 4,
+    "file": "bindingdb_cluster_seed4.npz",
+    "sha256": "f93a800dde36fab60249199b012946c1653b0c29ff635d00d5ddbc8be303cea0",
+    "selected_fold_seed": 2637,
+    "search_seed": 2609,
+    "seed_trials": 32,
+    "count": 15853,
+    "train_pair_order_sha256": "89c5a9ea6bf7f39a046643afceb60bcdcee6809c1b41dc78fee4ddefbc6396b2",
+    "fold_counts": [
+      5191,
+      4983,
+      5679
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "927d50489354d7be4cb357646d7c478f272ad05ea352fd94c7af704e8251340c",
+      "f2f4d23a0ee4d4499c224747726c6c7110dcfcb77a96480f688a8a824da964b7",
+      "13b5d0dab6b80c9de763b17c6af504b8976004e1b68d728641b4a82121159db1"
+    ]
+  },
+  "bindingdb_cold_seed0": {
+    "dataset": "bindingdb/cold",
+    "seed": 0,
+    "file": "bindingdb_cold_seed0.npz",
+    "sha256": "29107bc39c608e5061e38d92d32c63785cf7538251b491f2ddcd959f8c2a55a2",
+    "selected_fold_seed": 2237,
+    "search_seed": 2209,
+    "seed_trials": 32,
+    "count": 25106,
+    "train_pair_order_sha256": "6143c4c56d5a726ff59a8d1ed1d29f4b473cf4c85ade80d515607857638ad844",
+    "fold_counts": [
+      7974,
+      8474,
+      8658
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "7182ed58a44d5b38d697fcfd50b4beeb7e0c433c5a25b057a83411217521dfe0",
+      "0044644e1eea2b51bc3444ff957c87df37aeb6db2f4f48307b7c7b104f0edef4",
+      "923b1d22609f310f16722d9bc14a6126d6fa66a2e1a58c9dea21f69ac661a17e"
+    ]
+  },
+  "bindingdb_cold_seed1": {
+    "dataset": "bindingdb/cold",
+    "seed": 1,
+    "file": "bindingdb_cold_seed1.npz",
+    "sha256": "cbf0b1cef9affc3d6ffd4022e308af5ea87991f3b465df489cb34e9b766f3aac",
+    "selected_fold_seed": 2330,
+    "search_seed": 2309,
+    "seed_trials": 32,
+    "count": 25106,
+    "train_pair_order_sha256": "6143c4c56d5a726ff59a8d1ed1d29f4b473cf4c85ade80d515607857638ad844",
+    "fold_counts": [
+      8498,
+      7391,
+      9217
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "76bb2082df1ce78879dfd36229e16e51ab0de4f02d7bb8cf34fd6b00aa76eaa1",
+      "a2025aae25aad1ce535388a8cf2f9f0b2049be509c16fe1b1969875ff5708e99",
+      "0eb15bebdd371d21936b94d4f1df3c46ce4b35b7f55100cdab29da395ff99a72"
+    ]
+  },
+  "bindingdb_cold_seed2": {
+    "dataset": "bindingdb/cold",
+    "seed": 2,
+    "file": "bindingdb_cold_seed2.npz",
+    "sha256": "25d35c503d065d26cac76fc241f73e9bd4f16871cc53db8f5252363c9efed087",
+    "selected_fold_seed": 2421,
+    "search_seed": 2409,
+    "seed_trials": 32,
+    "count": 25106,
+    "train_pair_order_sha256": "6143c4c56d5a726ff59a8d1ed1d29f4b473cf4c85ade80d515607857638ad844",
+    "fold_counts": [
+      7842,
+      8418,
+      8846
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "1d537a98ae5585d8d19d299cb736520f6935c8c33371bef0d0a9f37eda9d47c6",
+      "8f4d23773146d26057e39eda322e3c1ace96b3579e7509c3d2d56275e6d00b62",
+      "8774f8b85c0f3109a6a1c84eaa3cb5d24c8b9d6286b1480b41998664d0c24e7e"
+    ]
+  },
+  "bindingdb_cold_seed3": {
+    "dataset": "bindingdb/cold",
+    "seed": 3,
+    "file": "bindingdb_cold_seed3.npz",
+    "sha256": "49d92a519565392ef87e9d712b12b324db23ef3fbc984ace4d64e63c6417e3a2",
+    "selected_fold_seed": 2515,
+    "search_seed": 2509,
+    "seed_trials": 32,
+    "count": 25106,
+    "train_pair_order_sha256": "6143c4c56d5a726ff59a8d1ed1d29f4b473cf4c85ade80d515607857638ad844",
+    "fold_counts": [
+      7679,
+      8630,
+      8797
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "3d2493b7aeecdee2ba780aba06e85e58a4e3d3e5ee3f4c502beca2166732847b",
+      "94a2735b076124073744ee4ba6a384709073eb0ebc12379f4f95e20b68eeb343",
+      "9c9afad26379f8f3777a0218ba2513616a8e737b383114497c25d47d7238ecf9"
+    ]
+  },
+  "bindingdb_cold_seed4": {
+    "dataset": "bindingdb/cold",
+    "seed": 4,
+    "file": "bindingdb_cold_seed4.npz",
+    "sha256": "c198c09f728edfe6c207d6a0376887428e19e0b669784f38b5f27da540a3f275",
+    "selected_fold_seed": 2628,
+    "search_seed": 2609,
+    "seed_trials": 32,
+    "count": 25106,
+    "train_pair_order_sha256": "6143c4c56d5a726ff59a8d1ed1d29f4b473cf4c85ade80d515607857638ad844",
+    "fold_counts": [
+      8179,
+      8969,
+      7958
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "4d61b92368acc017f4824bdee45078e5ac17904d6c1b1e31d88ca42972a46908",
+      "eb1493012daffc0fe9330cab2cfac58872f0239447ddda0b12052ecd5e7f0822",
+      "b8d5eb87652550f29ba69c86f3881ae63ebdff69b37259dcada29267a4aef22f"
+    ]
+  },
+  "biosnap_cold_seed0": {
+    "dataset": "biosnap/cold",
+    "seed": 0,
+    "file": "biosnap_cold_seed0.npz",
+    "sha256": "b1517aa3329b3140d28af40178f2f3fe4b80fd033c427fcc3c05e89771a19af9",
+    "selected_fold_seed": 2221,
+    "search_seed": 2209,
+    "seed_trials": 32,
+    "count": 13602,
+    "train_pair_order_sha256": "c049bbb2eefe391df86ca009a9a0931b30ee65c30cbd800c03ee72f4e0aaab07",
+    "fold_counts": [
+      4686,
+      4490,
+      4426
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "66cdaa64b20104789dcf9e777a85fd6ebe21c739cac07931d992f3b755519972",
+      "b0450e0071eb6ca573a4e60dfb756a496fbc46bd6794c0062de71ac8aa82058e",
+      "4918db3b1ae76928d9891b847a795d5be998e3b2ebef2d6807108338b0d6f8e6"
+    ]
+  },
+  "biosnap_cold_seed1": {
+    "dataset": "biosnap/cold",
+    "seed": 1,
+    "file": "biosnap_cold_seed1.npz",
+    "sha256": "6e49f11fcf7ac36181b64c00158548594cc27a799e2f88abf122a66450b1120a",
+    "selected_fold_seed": 2315,
+    "search_seed": 2309,
+    "seed_trials": 32,
+    "count": 13602,
+    "train_pair_order_sha256": "c049bbb2eefe391df86ca009a9a0931b30ee65c30cbd800c03ee72f4e0aaab07",
+    "fold_counts": [
+      4474,
+      4580,
+      4548
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "36d9f0738440f33726f242aa83d318f7603585c55c695dea1b37a80f9aa17716",
+      "83e333ad96f2e1de28e77f1384e333bfdeee32f5e3167cb4e448a87feaa98753",
+      "e3a8c8b9aa8ecb066e5fda15096e3c4c646217a67331bb773c9f86026043d258"
+    ]
+  },
+  "biosnap_cold_seed2": {
+    "dataset": "biosnap/cold",
+    "seed": 2,
+    "file": "biosnap_cold_seed2.npz",
+    "sha256": "48242a6ab605f22bccb6488b0d18df5b973082f3efa3ca84033e37dafffca333",
+    "selected_fold_seed": 2424,
+    "search_seed": 2409,
+    "seed_trials": 32,
+    "count": 13602,
+    "train_pair_order_sha256": "c049bbb2eefe391df86ca009a9a0931b30ee65c30cbd800c03ee72f4e0aaab07",
+    "fold_counts": [
+      4320,
+      4702,
+      4580
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "3076efca25b7764fe15de6f09577e1fc0b6142d66e8cd230679858a2e8f2c14f",
+      "a31acc9986307d6144d94f73ee1d8053d8ed43c35bd8739a5b4063541008a64c",
+      "fe98724e120b4648a282cd0cecce8781292116ced7ffed7540525d78ce461c19"
+    ]
+  },
+  "biosnap_cold_seed3": {
+    "dataset": "biosnap/cold",
+    "seed": 3,
+    "file": "biosnap_cold_seed3.npz",
+    "sha256": "0e77a511aa395f65afbf1d878edd191d89e667940efe6570b4e68de3c0878bf7",
+    "selected_fold_seed": 2521,
+    "search_seed": 2509,
+    "seed_trials": 32,
+    "count": 13602,
+    "train_pair_order_sha256": "c049bbb2eefe391df86ca009a9a0931b30ee65c30cbd800c03ee72f4e0aaab07",
+    "fold_counts": [
+      4543,
+      4537,
+      4522
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "9fc7ecb988ce4d82cf07998112bcd86d241675b38a564b935dd9e41b110cff01",
+      "816e91b819746842eeb30af9331b7704f1b44e54e3339b5f3f9bca9ad0be2a63",
+      "6dae897dcc0efe118352319a062522705c981f4fc0ddd0d2b9ddef64ef19f81f"
+    ]
+  },
+  "biosnap_cold_seed4": {
+    "dataset": "biosnap/cold",
+    "seed": 4,
+    "file": "biosnap_cold_seed4.npz",
+    "sha256": "823456105b02ad72c38db3cf8ec3e04bf28443cfa1e7b17e70ffa80ee0af75ab",
+    "selected_fold_seed": 2636,
+    "search_seed": 2609,
+    "seed_trials": 32,
+    "count": 13602,
+    "train_pair_order_sha256": "c049bbb2eefe391df86ca009a9a0931b30ee65c30cbd800c03ee72f4e0aaab07",
+    "fold_counts": [
+      4435,
+      4631,
+      4536
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "c6a62849e4083bb2edfc459d54a1582ca3f0de712b6f38435cc926385291f7c3",
+      "59c315751d191094f4e25d60cb04de934f77fe90940e16596044f68aa8b7827b",
+      "98a4013519878c0db32563ffb5a9784dc0f2d745f6b70876ace43d6b689b2fae"
+    ]
+  },
+  "biosnap_cluster_seed0": {
+    "dataset": "biosnap/cluster",
+    "seed": 0,
+    "file": "biosnap_cluster_seed0.npz",
+    "sha256": "2e15b172b202222c3866a0ead9d589801ebf831a59d628e9b6594e6721b962d1",
+    "selected_fold_seed": 2210,
+    "search_seed": 2209,
+    "seed_trials": 32,
+    "count": 9211,
+    "train_pair_order_sha256": "99d910d517df6c6996338aa385db37bf5ee75c86926fef73324a8b3c20c87a18",
+    "fold_counts": [
+      3138,
+      3091,
+      2982
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "29ea9627fd7d4d8c1d866a35338ae20f63724677463f9d56808ec0d29bb1b700",
+      "f79b39173c7fd7c3ca54e50cbc5944b19b785a1d188ec7c77574f3e9afc79c4e",
+      "dbdf296aad85b4cdd58228e43640569a32fa2f6a338150b4e83d4c3839047bd0"
+    ]
+  },
+  "biosnap_cluster_seed1": {
+    "dataset": "biosnap/cluster",
+    "seed": 1,
+    "file": "biosnap_cluster_seed1.npz",
+    "sha256": "22f170200a1605ebf8d40e5aab46fdfe4be66ceb2fed13156f95b04d775b79be",
+    "selected_fold_seed": 2314,
+    "search_seed": 2309,
+    "seed_trials": 32,
+    "count": 9211,
+    "train_pair_order_sha256": "99d910d517df6c6996338aa385db37bf5ee75c86926fef73324a8b3c20c87a18",
+    "fold_counts": [
+      3019,
+      3065,
+      3127
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "222f89cad424864b40fe0f2589d7070feabdd322b6a7ebc6c408fe1d39785dd9",
+      "583914c79f63be883fe3b7124601cfb48b32fade414f2f9b977e4b0423396b53",
+      "91fa134c4ffe00e61c53a960c5d659dedd37770686de7b920167bf8082adcc35"
+    ]
+  },
+  "biosnap_cluster_seed2": {
+    "dataset": "biosnap/cluster",
+    "seed": 2,
+    "file": "biosnap_cluster_seed2.npz",
+    "sha256": "4013388172ab83ef7f7c74793f8566dc46d90cc99ffdf85fb1af9f59b95c4dbe",
+    "selected_fold_seed": 2428,
+    "search_seed": 2409,
+    "seed_trials": 32,
+    "count": 9211,
+    "train_pair_order_sha256": "99d910d517df6c6996338aa385db37bf5ee75c86926fef73324a8b3c20c87a18",
+    "fold_counts": [
+      2947,
+      3210,
+      3054
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "946099f9c205c5d247b9db592595191ed75f742a903fc15ea0551adbac6651c8",
+      "81682c4abbae4deb080d8fc58984a719d1a0ee96c6731df24468b9a57acacc8a",
+      "ee835c0f0b4215df9cb47fa962714de341e4a94e21e9ace26919714164d09ea7"
+    ]
+  },
+  "biosnap_cluster_seed3": {
+    "dataset": "biosnap/cluster",
+    "seed": 3,
+    "file": "biosnap_cluster_seed3.npz",
+    "sha256": "e1e34b4444e55280942bb1e1fc155912eed502a1ca2fefbb456b3e25578cb763",
+    "selected_fold_seed": 2511,
+    "search_seed": 2509,
+    "seed_trials": 32,
+    "count": 9211,
+    "train_pair_order_sha256": "99d910d517df6c6996338aa385db37bf5ee75c86926fef73324a8b3c20c87a18",
+    "fold_counts": [
+      2923,
+      3083,
+      3205
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "50a34d0c0b409cc87cf41f8eac2c1194fb0b69b43461f14b76a0b97f421aa74c",
+      "7223af43d8d4f986c8987dae352ad07ecd010e25a8e123451b9d8590c9ff1e02",
+      "aca7ca4cda351310c6fb4833257a79bc666fe02065dea5e0477b69cb875e660b"
+    ]
+  },
+  "biosnap_cluster_seed4": {
+    "dataset": "biosnap/cluster",
+    "seed": 4,
+    "file": "biosnap_cluster_seed4.npz",
+    "sha256": "ab99e27272e7b62d3332eed355dfd18682bf03c2bf621c64c3bafac1a476888f",
+    "selected_fold_seed": 2621,
+    "search_seed": 2609,
+    "seed_trials": 32,
+    "count": 9211,
+    "train_pair_order_sha256": "99d910d517df6c6996338aa385db37bf5ee75c86926fef73324a8b3c20c87a18",
+    "fold_counts": [
+      2907,
+      3124,
+      3180
+    ],
+    "historical_membership_sha256_matched": true,
+    "historical_membership_csv_sha256": [
+      "c64d8e9506837585c71526dec24e03ad4227e3a352913fc92aa94906325a58bd",
+      "a1aa2f7fd90ea84ba11ca5d9182cd7d1cc9f51a43707f8b01de587e4781db732",
+      "906f5d9357636cd8472d51e678b8751d09c17703c8b81d44e2076d4ab53c59b9"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+# Local source-release validation stack; install the appropriate PyTorch GPU build.
+torch==2.10.0
+numpy==2.3.5
+scipy==1.16.3
+pandas==3.0.5
+scikit-learn==1.7.2
+rdkit==2026.3.4
+fair-esm==2.0.0
+tqdm==4.67.1
